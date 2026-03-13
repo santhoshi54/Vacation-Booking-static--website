@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    text-align: center;
+     font-family:Calibri sans-serif;
+
+}
+header h1 {
+    background-color:mediumpurple;
+    font-size:80px;
+    padding:30px;
+    color:black;
+}
+nav{
+    background-color:lightgrey;
+    padding:20px;
+}
+nav a{
+    color:black;
+    padding:20px 30px;
+    text-decoration:none;
+
+}
+nav a:hover{
+    background-color:mediumpurple;
+    color:white;
+    font-size:30px;
+    transition:0.5s;
+}
+h1{
+    color:gray;
+    font-size:80px;
+}
+button{
+    background-color: gray;
+    color:white;
+      border: none;
+    padding:10px;
+    font-size:25px;
+    margin:10px;
+    border-radius: 10px;
+}
+button:hover {
+    transition: all 0.2s ease;
+    border-radius: 30px;
+    color: black;
+    font-size:40px;
+}
+p{
+    font-size:25px;
+    color:gray;
+    padding:20px;
+}
+.home{
+    padding:100px;
+}
+img{
+    width:500px;
+    height:400px;
+}
+.Our_packages figure{
+    box-shadow: 0 0 10px black;
+    width:300px;
+    padding:10px;
+    text-align:center;
+    border-radius:8px;
+    display:inline-block;
+    vertical-align:top;
+    margin:40px;
+    height:500px;
+}
+
+.Our_packages figure img{
+    width:100%;
+    height:200px;
+}
+.Our_packages{
+    text-align:center;
+    font-size:25px;
+}
+.Our_packages figure p{
+    font-size:20px;
+}
+
+.Our_packages figure:hover{
+    transform: scale(1.07);
+    box-shadow: 0 15px 40px gray;
+}
+.footer{
+    background-color: mediumpurple;
+    color:black;
+    padding:30px;
+    margin:0;
+}
+.contact{
+    background-color:lightgrey;
+    padding:20px;
+   margin:0;
+}
